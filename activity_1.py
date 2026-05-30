@@ -1,0 +1,1 @@
+print\(\'Hello, World!\'\)\nprint\(2 + 2\)\n# This is a comment
